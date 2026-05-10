@@ -1,0 +1,23 @@
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+hydrocontrol/data/hydrocontrol.db
+
+# Dependencies
+.venv/
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
